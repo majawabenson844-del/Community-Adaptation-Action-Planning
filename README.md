@@ -6,7 +6,7 @@ This repository describes the quantitative analysis for the paper *"Community Ad
 - **Respondents:** 120 purposively selected Lead Farmers in four wards: Ward 1 (n = 18), Ward 4 (n = 29), Ward 6 (n = 46) and Ward 8 (n = 27).
 - **Instrument:** semi-structured questionnaire (hazard rankings and adoption of adaptation strategies).
 - **Software:** R / RStudio.
-- **Data availability:** available from the authors on reasonable request.
+- **Data availability:** available in the repository
 
 ## Methods
 Because the variables are nominal or ordinal, non-parametric tests were used.
