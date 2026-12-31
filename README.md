@@ -60,4 +60,4 @@ This is weak agreement between individual respondents. At group level, however, 
 - The design is cross-sectional, and hazard and adoption data are self-reported.
 
 ## Citation
-Mvuwu, T., Majawa, B. T., & Manyakaidze, P. *Community Adaptation Action Planning for resilient agro-pastoral food systems in Zvishavane district of Zimbabwe.* [Add journal / DOI when published]
+Mvuwu, T., Majawa, B. T., & Manyakaidze, P. *Community Adaptation Action Planning for resilient agro-pastoral food systems in Zvishavane district of Zimbabwe.* [journal / DOI when published]
